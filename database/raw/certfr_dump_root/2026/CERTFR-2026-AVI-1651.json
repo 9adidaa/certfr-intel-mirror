@@ -1,0 +1,66 @@
+{
+  "$ref": "https://www.cert.ssi.gouv.fr/openapi.json",
+  "affected_systems": [
+    {
+      "description": "Citrix XenServer version 9 sans le dernier correctif de sécurité",
+      "product": {
+        "name": "XenServer",
+        "vendor": {
+          "name": "Citrix",
+          "scada": false
+        }
+      }
+    },
+    {
+      "description": "Citrix XenServer version 8.4 sans le dernier correctif de sécurité",
+      "product": {
+        "name": "XenServer",
+        "vendor": {
+          "name": "Citrix",
+          "scada": false
+        }
+      }
+    }
+  ],
+  "affected_systems_content": "",
+  "content": "## Solutions\n\nSe référer au bulletin de sécurité de l'éditeur pour l'obtention des correctifs (cf. section Documentation).",
+  "cves": [
+    {
+      "name": "CVE-2026-137709",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-137709"
+    },
+    {
+      "name": "CVE-2026-119782",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-119782"
+    },
+    {
+      "name": "CVE-2026-119781",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-119781"
+    }
+  ],
+  "links": [],
+  "reference": "CERTFR-2026-AVI-1651",
+  "revisions": [
+    {
+      "description": "Version initiale",
+      "revision_date": "2026-12-01T00:00:00.000000"
+    }
+  ],
+  "risks": [
+    {
+      "description": "Contournement de la politique de sécurité"
+    },
+    {
+      "description": "Élévation de privilèges"
+    }
+  ],
+  "summary": "De multiples vulnérabilités ont été découvertes dans Citrix XenServer. Elles permettent à un attaquant de provoquer une élévation de privilèges et un contournement de la politique de sécurité.",
+  "title": "Multiples vulnérabilités dans Citrix XenServer",
+  "vendor_advisories": [
+    {
+      "published_at": "2026-11-30",
+      "title": "Bulletin de sécurité Citrix CTX697381",
+      "url": "https://support.citrix.com/support-home/kbsearch/article?articleNumber=CTX697381&articleURL=XenServer_Security_Update_for_CVE_2026_119781_CVE_2026_119782_and_CVE_2026_137709"
+    }
+  ]
+}
