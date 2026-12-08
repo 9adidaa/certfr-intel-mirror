@@ -27,7 +27,7 @@ Cette documentation a pour objectif de fournir une référence technique sur les
 ---
 
 <!-- STATUS:START -->
-Last CI success: 2026-12-07 04:36 UTC
+Last CI success: 2026-12-08 09:36 UTC
 
 ### Validation
 | Check | Status |
@@ -38,7 +38,7 @@ Last CI success: 2026-12-07 04:36 UTC
 | Tests executed | **11 passed** |
 
 ### Dataset size
-- Advisories: **18020**
-- Unique CVEs: **109477**
+- Advisories: **18024**
+- Unique CVEs: **109499**
 
 <!-- STATUS:END -->
