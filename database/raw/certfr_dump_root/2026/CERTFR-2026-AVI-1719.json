@@ -1,0 +1,45 @@
+{
+  "$ref": "https://www.cert.ssi.gouv.fr/openapi.json",
+  "affected_systems": [
+    {
+      "description": "Secure Email Gateway avec le filtre anti-pourriels (Anti-Spam) versions antérieures à 3.13.3-118",
+      "product": {
+        "name": "Secure Email Gateway",
+        "vendor": {
+          "name": "Cisco",
+          "scada": false
+        }
+      }
+    }
+  ],
+  "affected_systems_content": "",
+  "content": "## Solutions\n\nSe référer au bulletin de sécurité de l'éditeur pour l'obtention des correctifs (cf. section Documentation).",
+  "cves": [
+    {
+      "name": "CVE-2026-131530",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-131530"
+    }
+  ],
+  "links": [],
+  "reference": "CERTFR-2026-AVI-1719",
+  "revisions": [
+    {
+      "description": "Version initiale",
+      "revision_date": "2026-12-10T00:00:00.000000"
+    }
+  ],
+  "risks": [
+    {
+      "description": "Exécution de code arbitraire à distance"
+    }
+  ],
+  "summary": "Une vulnérabilité a été découverte dans Cisco Secure Email Gateway. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.\n\nCisco indique que la vulnérabilité CVE-2026-131530 est activement exploitée.\n\nL'éditeur fournit un indicateur de compromission à rechercher dans les journaux système.",
+  "title": "Vulnérabilité dans Cisco Secure Email Gateway",
+  "vendor_advisories": [
+    {
+      "published_at": "2026-12-09",
+      "title": "Bulletin de sécurité Cisco cisco-sa-esa-code-inj-8zUTerfW",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW"
+    }
+  ]
+}
