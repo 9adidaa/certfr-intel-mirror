@@ -1,0 +1,93 @@
+{
+  "$ref": "https://www.cert.ssi.gouv.fr/openapi.json",
+  "affected_systems": [
+    {
+      "description": "Xen versions unstable sans les correctifs xsa550.patch, xsa551.patch et xsa549.patch",
+      "product": {
+        "name": "Xen",
+        "vendor": {
+          "name": "XEN",
+          "scada": false
+        }
+      }
+    },
+    {
+      "description": "Xen versions 4.19.x et 4.20.x sans le correctif  xsa551-4.20.patch",
+      "product": {
+        "name": "Xen",
+        "vendor": {
+          "name": "XEN",
+          "scada": false
+        }
+      }
+    },
+    {
+      "description": "Xen versions 4.17.x sans les correctifs xsa550.patch, xsa551-4.17.patch et xsa549.patch",
+      "product": {
+        "name": "Xen",
+        "vendor": {
+          "name": "XEN",
+          "scada": false
+        }
+      }
+    },
+    {
+      "description": "Xen versions 4.18.x sans le correctif  xsa551-4.18.patch",
+      "product": {
+        "name": "Xen",
+        "vendor": {
+          "name": "XEN",
+          "scada": false
+        }
+      }
+    }
+  ],
+  "affected_systems_content": "",
+  "content": "## Solutions\n\nSe référer au bulletin de sécurité de l'éditeur pour l'obtention des correctifs (cf. section Documentation).",
+  "cves": [
+    {
+      "name": "CVE-2026-142566",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-142566"
+    },
+    {
+      "name": "CVE-2026-142568",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-142568"
+    },
+    {
+      "name": "CVE-2026-142567",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-142567"
+    }
+  ],
+  "links": [],
+  "reference": "CERTFR-2026-AVI-1737",
+  "revisions": [
+    {
+      "description": "Version initiale",
+      "revision_date": "2026-12-14T00:00:00.000000"
+    }
+  ],
+  "risks": [
+    {
+      "description": "Déni de service à distance"
+    }
+  ],
+  "summary": "De multiples vulnérabilités ont été découvertes dans Xen. Elles permettent à un attaquant de provoquer un déni de service à distance.",
+  "title": "Multiples vulnérabilités dans Xen",
+  "vendor_advisories": [
+    {
+      "published_at": "2026-12-11",
+      "title": "Bulletin de sécurité Xen xsa/advisory-550",
+      "url": "https://xenbits.xen.org/xsa/advisory-550.html"
+    },
+    {
+      "published_at": "2026-12-11",
+      "title": "Bulletin de sécurité Xen xsa/advisory-551",
+      "url": "https://xenbits.xen.org/xsa/advisory-551.html"
+    },
+    {
+      "published_at": "2026-12-11",
+      "title": "Bulletin de sécurité Xen xsa/advisory-549",
+      "url": "https://xenbits.xen.org/xsa/advisory-549.html"
+    }
+  ]
+}
