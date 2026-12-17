@@ -1,0 +1,51 @@
+{
+  "$ref": "https://www.cert.ssi.gouv.fr/openapi.json",
+  "affected_systems": [
+    {
+      "description": "Redis et Redis Stack versions sorties le 14 décembre 2026",
+      "product": {
+        "name": "redis-server",
+        "vendor": {
+          "name": "Redis",
+          "scada": false
+        }
+      }
+    }
+  ],
+  "affected_systems_content": "",
+  "content": "## Solutions\n\nSe référer au bulletin de sécurité de l'éditeur pour l'obtention des correctifs (cf. section Documentation).",
+  "cves": [],
+  "links": [
+    {
+      "title": "Billet de blogue Aikido du 16 décembre 2026",
+      "url": "https://www.aikido.dev/blog/redis-github-accounts-compromised"
+    }
+  ],
+  "reference": "CERTFR-2026-AVI-1740",
+  "revisions": [
+    {
+      "description": "Version initiale",
+      "revision_date": "2026-12-16T00:00:00.000000"
+    }
+  ],
+  "risks": [
+    {
+      "description": "Exécution de code arbitraire à distance"
+    },
+    {
+      "description": "Atteinte à l'intégrité des données"
+    },
+    {
+      "description": "Atteinte à la confidentialité des données"
+    }
+  ],
+  "summary": "Le 14 décembre 2026, un attaquant a compromis les comptes de deux développeurs Redis et a poussé des flux de travaux malveillants dans plusieurs dépôts de l'éditeur, dont RediSearch, RedisJSON, RedisTimeSeries et le fournisseur Redis Cloud Terraform.\n\nAikido a publié un billet de blogue (cf. section Documentation) détaillant les premiers éléments de la réponse à l'incident. Pour l'instant, Redis n'est pas en mesure d'indiquer l'étendue des secrets qui auraient pu être exposés, voire compromis. Cela permettrait à l'attaquant de pousser des versions validées, mais potentiellement piégées.\n\nSelon eux, sont potentiellement affectés ceux qui utilisent :\n* `RediSearch`, `RedisJSON` ou `RedisTimeSeries` ;\n* `jsonpath_rs` ;\n* `RedisLabs/terraform-provider-rediscloud` ;\n* `memtier_benchmark` ou d'autres outils de mesures de performance Redis.\n\nAikido conseille de :\n* suspendre les mises à jour automatiques de paquets Redis en les verrouillant dans leurs versions antérieures au 14 décembre 2026 ;\n* effectuer l'inventaire de tous les paquets Redis et vérifier tout ce qui a été installé depuis cette date ;\n* vérifier les commits des nouvelles versions par apport à leurs tags et journaux ;\n* préserver les artefacts de déploiement ainsi que les journaux et s'assurer qu'une restauration à une version antérieure est possible.",
+  "title": "Compromission de l'environnement de développement Redis",
+  "vendor_advisories": [
+    {
+      "published_at": "2026-12-15",
+      "title": "site officiel Redis",
+      "url": "https://redis.io/fr/"
+    }
+  ]
+}
