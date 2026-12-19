@@ -1,0 +1,45 @@
+{
+  "$ref": "https://www.cert.ssi.gouv.fr/openapi.json",
+  "affected_systems": [
+    {
+      "description": "Toutes versions du noyau Linux postérieures à 4.20 et antérieures à 6.1.195, 6.6.165, 6.12.122, 6.18.68, 7.3.9 et 7.4-rc6",
+      "product": {
+        "name": "Kernel",
+        "vendor": {
+          "name": "Linux",
+          "scada": true
+        }
+      }
+    }
+  ],
+  "affected_systems_content": "",
+  "content": "<table><thead>\n    <tr>\n    <th align=\"left\">Identifiants</th>\n    <th align=\"center\">CVSS</th>\n    </tr>\n</thead>\n<tbody>\n    <tr>\n    <td align=\"left\">\n        <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-145930\">CVE-2026-145930</a>\n            <br>\n        <a href=\"https://agus.red/DirtyWrap\">DirtyWrap</a>\n        <br>\n        </td>\n    <td align=\"center\">\n        <a href=\"https://nvd.nist.gov/vuln-metrics/cvss/v3-calculator?vector=CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H\">7.8</a>\n            </td>\n</tr>\n</tbody>\n</table>\n\n<h2 id=\"exploitation\">Exploitation</h2>\n<table>\n    <thead>\n    <tr>\n    <th>Type</th>\n    <th>Date</th>\n    <th>Référence</th>\n    <th>Confiance</th>\n    </tr>\n    </thead>\n    <tbody>\n    <tr>\n        <td>Preuve de concept </td>\n        <td>16 décembre 2026</td>\n        <td><a href=\"https://agus.red/DirtyWrap#exploit\">Billet de blog du chercheur</a></td>\n        <td><span tabindex=\"0\" aria-describedby=\"tooltip-confiance\" style=\"text-decoration: underline dotted; cursor: help;\" data-fr-js-tooltip-referent=\"true\">Validé</span></p><span class=\"fr-tooltip fr-placement fr-placement--top fr-placement--center\" id=\"tooltip-confiance\" role=\"tooltip\" data-fr-js-tooltip=\"true\" style=\"transform: translate(-113px, -1008px); --arrow-x: -1.23px;\">Le CERT-FR considère la source comme fiable</span>\n        </td>\n        </tr>\n    </tbody></table>\n\n## Solutions\n\nSe référer au bulletin de sécurité de l'éditeur pour l'obtention des correctifs (cf. section Documentation).",
+  "cves": [
+    {
+      "name": "CVE-2026-145930",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-145930"
+    }
+  ],
+  "links": [],
+  "reference": "CERTFR-2026-AVI-1746",
+  "revisions": [
+    {
+      "description": "Version initiale",
+      "revision_date": "2026-12-18T00:00:00.000000"
+    }
+  ],
+  "risks": [
+    {
+      "description": "Élévation de privilèges"
+    }
+  ],
+  "summary": "Une vulnérabilité a été découverte dans le noyau Linux (DirtyWrap). Elle permet à un attaquant de provoquer une élévation de privilèges.",
+  "title": "Vulnérabilité dans le noyau Linux (DirtyWrap)",
+  "vendor_advisories": [
+    {
+      "published_at": "2026-12-16",
+      "title": "Billet de blogue du chercheur",
+      "url": "https://agus.red/DirtyWrap"
+    }
+  ]
+}
