@@ -1,0 +1,80 @@
+{
+  "$ref": "https://www.cert.ssi.gouv.fr/openapi.json",
+  "affected_systems": [
+    {
+      "description": "boss versions antérieures à Service Pack 1.15.0",
+      "product": {
+        "name": "boss",
+        "vendor": {
+          "name": "Carel",
+          "scada": false
+        }
+      }
+    },
+    {
+      "description": "boss micro versions antérieures à Service Pack 1.15.0",
+      "product": {
+        "name": "boss micro",
+        "vendor": {
+          "name": "Carel",
+          "scada": false
+        }
+      }
+    },
+    {
+      "description": "boss mini versions antérieures à Service Pack 1.15.0 hotfix\n20260501",
+      "product": {
+        "name": "boss mini",
+        "vendor": {
+          "name": "Carel",
+          "scada": false
+        }
+      }
+    },
+    {
+      "description": "boss one versions antérieures à Service Pack 1.15.0",
+      "product": {
+        "name": "boss one",
+        "vendor": {
+          "name": "Carel",
+          "scada": false
+        }
+      }
+    }
+  ],
+  "affected_systems_content": "",
+  "content": "| Identifiants                                                                                         |                                                              CVSS                                                               |\n| :--------------------------------------------------------------------------------------------------- | :-----------------------------------------------------------------------------------------------------------------------------: |\n| CVE-2026-149358<br> | 9.3|\n\n## Exploitation\n\n| Type         | Date             | Référence                                                                                          | Confiance |\n|--------------|------------------|----------------------------------------------------------------------------------------------------|------------|\n| Exploitation | Depuis novembre 2026 | [Publication du CSIRT Italie](https://www.acn.gov.it/portale/w/rilevata-vulnerabilita-in-prodotti-carel) | Validé |\n\nLe CERT-FR recommande de ne pas exposer les interfaces d'administration sur Internet.\n\n## Solutions\n\nSe référer au bulletin de sécurité de l'éditeur pour l'obtention des correctifs (cf. section Documentation).",
+  "cves": [
+    {
+      "name": "CVE-2026-149358",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-149358"
+    }
+  ],
+  "links": [
+    {
+      "title": "Lien vers l'alerte du CSIRT Italie",
+      "url": "https://www.acn.gov.it/portale/w/rilevata-vulnerabilita-in-prodotti-carel"
+    }
+  ],
+  "reference": "CERTFR-2026-AVI-1750",
+  "revisions": [
+    {
+      "description": "Version initiale",
+      "revision_date": "2026-12-22T00:00:00.000000"
+    }
+  ],
+  "risks": [
+    {
+      "description": "Contournement de la politique de sécurité"
+    }
+  ],
+  "summary": "Une vulnérabilité a été découverte dans les produits Carel. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+  "title": "Vulnérabilité dans les produits Carel",
+  "vendor_advisories": [
+    {
+      "published_at": "2026-12-21",
+      "title": "Bulletin de sécurité de l'éditeur",
+      "url": "https://cmslr.carel.com/documents/d/global/202673_security_advisory"
+    }
+  ]
+}
