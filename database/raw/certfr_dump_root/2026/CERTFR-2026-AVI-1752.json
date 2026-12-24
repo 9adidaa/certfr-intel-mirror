@@ -1,0 +1,55 @@
+{
+  "$ref": "https://www.cert.ssi.gouv.fr/openapi.json",
+  "affected_systems": [
+    {
+      "description": "Ops Manager versions 9.0.0 antérieures ou égales à 9.0.3",
+      "product": {
+        "name": "Ops Manager",
+        "vendor": {
+          "name": "MongoDB",
+          "scada": false
+        }
+      }
+    },
+    {
+      "description": "Ops Manager versions 8.0.0 antérieures ou égales à 8.0.29",
+      "product": {
+        "name": "Ops Manager",
+        "vendor": {
+          "name": "MongoDB",
+          "scada": false
+        }
+      }
+    }
+  ],
+  "affected_systems_content": "",
+  "content": "| Identifiants                                                                                         |                                                              CVSS                                                               |\n| :--------------------------------------------------------------------------------------------------- | :-----------------------------------------------------------------------------------------------------------------------------: |\n| [CVE-2026-155101](https://nvd.nist.gov/vuln/detail/cve-2026-155101)<br> | [9.3](https://nvd.nist.gov/vuln-metrics/cvss/v4-calculator?&cveId=CVE-2026-155101&vector=CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X&version=4.0&sourcNamee=cna@mongodb.com)|\n\n## Solutions\n\nSe référer au bulletin de sécurité de l'éditeur pour l'obtention des correctifs (cf. section Documentation).",
+  "cves": [
+    {
+      "name": "CVE-2026-155101",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-155101"
+    }
+  ],
+  "links": [],
+  "reference": "CERTFR-2026-AVI-1752",
+  "revisions": [
+    {
+      "description": "Version initiale",
+      "revision_date": "2026-12-23T00:00:00.000000"
+    }
+  ],
+  "risks": [
+    {
+      "description": "Contournement de la politique de sécurité"
+    }
+  ],
+  "summary": "Une vulnérabilité a été découverte dans MongoDB Ops Manager. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+  "title": "Vulnérabilité dans MongoDB Ops Manager",
+  "vendor_advisories": [
+    {
+      "published_at": "2026-12-22",
+      "title": "Bulletin de sécurité MongoDB CLOUDP-483114",
+      "url": "https://jira.mongodb.org/browse/CLOUDP-483114"
+    }
+  ]
+}
