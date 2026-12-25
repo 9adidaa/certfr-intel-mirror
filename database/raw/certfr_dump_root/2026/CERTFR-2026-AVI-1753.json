@@ -1,0 +1,65 @@
+{
+  "$ref": "https://www.cert.ssi.gouv.fr/openapi.json",
+  "affected_systems": [
+    {
+      "description": "Tomcat versions 11.0.x antérieures à 11.0.30",
+      "product": {
+        "name": "Tomcat",
+        "vendor": {
+          "name": "Apache",
+          "scada": false
+        }
+      }
+    },
+    {
+      "description": "Tomcat versions 9.0.x antérieures à 9.0.125",
+      "product": {
+        "name": "Tomcat",
+        "vendor": {
+          "name": "Apache",
+          "scada": false
+        }
+      }
+    },
+    {
+      "description": "Tomcat versions 10.1.x antérieures à 10.1.63",
+      "product": {
+        "name": "Tomcat",
+        "vendor": {
+          "name": "Apache",
+          "scada": false
+        }
+      }
+    }
+  ],
+  "affected_systems_content": "",
+  "content": "| Identifiants                                                                                         |                                                              CVSS                           |                                  \n| :--------------------------------------------------------------------------------------------------- | :-----------------------------------------------------------------------------------------------------------------------------: |\n| [CVE-2026-138046](https://nvd.nist.gov/vuln/detail/cve-2026-138046)<br> | [9.8](https://nvd.nist.gov/vuln-metrics/cvss/v3-calculator?cveId=CVE-2026-138046&vector=CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H&version=3.1&sourceName=CISA-ADP)|\n\n| Exploitation        | Date             | Référence                                                                                          | Confiance |\n|--------------|------------------|----------------------------------------------------------------------------------------------------|------------| \n| Publication | 23 décembre 2026 | [Publication d'une preuve de concept](https://github.com/Xeyalm/CVE-2026-138046) | Qualifié |\n\n## Solutions\n\nSe référer au bulletin de sécurité de l'éditeur pour l'obtention des correctifs (cf. section Documentation).",
+  "cves": [
+    {
+      "name": "CVE-2026-138046",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-138046"
+    }
+  ],
+  "links": [],
+  "reference": "CERTFR-2026-AVI-1753",
+  "revisions": [
+    {
+      "description": "Version initiale",
+      "revision_date": "2026-12-24T00:00:00.000000"
+    }
+  ],
+  "risks": [
+    {
+      "description": "Contournement de la politique de sécurité"
+    }
+  ],
+  "summary": "Une vulnérabilité a été découverte dans Apache Tomcat. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+  "title": "Vulnérabilité dans Apache Tomcat",
+  "vendor_advisories": [
+    {
+      "published_at": "2026-12-23",
+      "title": "Bulletin de sécurité de l'éditeur",
+      "url": "https://lists.apache.org/thread/rmkwp7pmbqxsl9ocp031g36c4f2ktnvw"
+    }
+  ]
+}
