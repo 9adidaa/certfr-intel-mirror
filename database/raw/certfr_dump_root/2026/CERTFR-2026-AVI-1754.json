@@ -1,0 +1,60 @@
+{
+  "$ref": "https://www.cert.ssi.gouv.fr/openapi.json",
+  "affected_systems": [
+    {
+      "description": "Forgejo versions antérieures à 15.0.15",
+      "product": {
+        "name": "Forgejo",
+        "vendor": {
+          "name": "Forgejo",
+          "scada": true
+        }
+      }
+    },
+    {
+      "description": "Forgejo versions 17.x antérieures à 17.0.15",
+      "product": {
+        "name": "Forgejo",
+        "vendor": {
+          "name": "Forgejo",
+          "scada": true
+        }
+      }
+    }
+  ],
+  "affected_systems_content": "",
+  "content": "| Identifiants                                                                                         |                                                              CVSS                           |                                  \n| :--------------------------------------------------------------------------------------------------- | :-----------------------------------------------------------------------------------------------------------------------------: |\n| [CVE-2026-159194](https://nvd.nist.gov/vuln/detail/cve-2026-159194)<br> | [9.9](https://nvd.nist.gov/vuln-metrics/cvss/v3-calculator?cveId=CVE-2026-159194&vector=CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:L&version=3.1&sourceName=CISA-ADP)|\n\n## Exploitation\n| Type         | Date             | Référence                                                                                          | Confiance |\n|--------------|------------------|----------------------------------------------------------------------------------------------------|------------|\n| Exploitation | Depuis le 24 décembre 2026 | [Publication de Forgejo](https://codeberg.org/forgejo/forgejo/src/branch/forgejo/release-notes-published/17.0.5.md) | Qualifié |\n\n## Solutions\n\nSe référer au bulletin de sécurité de l'éditeur pour l'obtention des correctifs (cf. section Documentation).",
+  "cves": [
+    {
+      "name": "CVE-2026-159194",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-159194"
+    }
+  ],
+  "links": [],
+  "reference": "CERTFR-2026-AVI-1754",
+  "revisions": [
+    {
+      "description": "Version initiale",
+      "revision_date": "2026-12-28T00:00:00.000000"
+    }
+  ],
+  "risks": [
+    {
+      "description": "Exécution de code arbitraire à distance"
+    }
+  ],
+  "summary": "Une vulnérabilité a été découverte dans Forgejo. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+  "title": "Vulnérabilité dans Forgejo",
+  "vendor_advisories": [
+    {
+      "published_at": "2026-12-23",
+      "title": "Bulletin de sécurité Forgejo",
+      "url": "https://codeberg.org/forgejo/forgejo/src/branch/forgejo/release-notes-published/15.0.15.md"
+    },
+    {
+      "published_at": "2026-12-23",
+      "title": "Bulletin de sécurité Forgejo",
+      "url": "https://codeberg.org/forgejo/forgejo/src/branch/forgejo/release-notes-published/17.0.5.md"
+    }
+  ]
+}
