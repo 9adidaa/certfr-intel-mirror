@@ -1,0 +1,62 @@
+{
+  "$ref": "https://www.cert.ssi.gouv.fr/openapi.json",
+  "affected_systems": [
+    {
+      "description": "CyberElements Cleanroom versions 4.6.1 et antérieures",
+      "product": {
+        "name": "CyberElements Cleanroom",
+        "vendor": {
+          "name": "Systancia",
+          "scada": true
+        }
+      }
+    },
+    {
+      "description": "CyberElements Gate versions 8.9.1 et antérieures",
+      "product": {
+        "name": "CyberElements Gate",
+        "vendor": {
+          "name": "Systancia",
+          "scada": true
+        }
+      }
+    }
+  ],
+  "affected_systems_content": "",
+  "content": "| Identifiants                                                                                         |                                                              CVSS                                                               |\n| :--------------------------------------------------------------------------------------------------- | :-----------------------------------------------------------------------------------------------------------------------------: |\n| [CVE-2026-145722](https://nvd.nist.gov/vuln/detail/cve-2026-145722)<br> | [10](https://nvd.nist.gov/vuln-metrics/cvss/v3-calculator?cveId=CVE-2026-145722&vector=CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:A/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X&version=4.0&sourceName=CISA-ADP)|\n| [CVE-2026-145723](https://nvd.nist.gov/vuln/detail/cve-2026-145723)<br> | [8.5](https://nvd.nist.gov/vuln-metrics/cvss/v3-calculator?cveId=CVE-2026-145723&vector=CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:A/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X&version=4.0&sourceName=CISA-ADP)|\n\n## Exploitation\n\n| Type         | Date             | Référence                                                                                          | Confiance |\n|--------------|------------------|----------------------------------------------------------------------------------------------------|------------|\n| Exploitation | 28 décembre 2026 | Le CERT-FR a connaissance d'exploitation | Validé |\n\n## Solutions\n\nSe référer au bulletin de sécurité de l'éditeur pour l'obtention des correctifs (cf. section Documentation).",
+  "cves": [
+    {
+      "name": "CVE-2026-145723",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-145723"
+    },
+    {
+      "name": "CVE-2026-145722",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-145722"
+    }
+  ],
+  "links": [],
+  "reference": "CERTFR-2026-AVI-1757",
+  "revisions": [
+    {
+      "description": "Version initiale",
+      "revision_date": "2026-12-30T00:00:00.000000"
+    }
+  ],
+  "risks": [
+    {
+      "description": "Exécution de code arbitraire à distance"
+    },
+    {
+      "description": "Élévation de privilèges"
+    }
+  ],
+  "summary": "De multiples vulnérabilités ont été découvertes dans les produits Systancia. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et une élévation de privilèges.",
+  "title": "Multiples vulnérabilités dans les produits Systancia",
+  "vendor_advisories": [
+    {
+      "published_at": "2026-12-28",
+      "title": "Bulletin de sécurité Systancia",
+      "url": "https://www.systancia.com/cstd-rce-pre-authentifiee-avec-elevation-de-privilege-pour-les-produits-cyberelements-gate-et-cyberelements-cleanroom/"
+    }
+  ]
+}
